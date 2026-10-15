@@ -10,10 +10,18 @@
   {
     "id": "project-2",
     "title": "Job Tracker",
-    "description": "Python system scheduled via GitHub Actions every 2 hours, monitoring 100+ job sites through the JobSpy and Workday APIs with change detection and real-time Discord notifications.",
-    "tech": ["Python", "Selenium", "BeautifulSoup", "Discord API"],
-    "github": "https://github.com/jlu443/Job-Tracker-V2/actions",
-    "live": null
+    "description": "Serverless GitHub Actions pipeline that scans 7,000+ job boards across 11 applicant-tracking systems every 30 minutes, posting new US tech internships and new-grad roles to Discord and a shared Google Sheet, with daily accuracy checks against curated lists.",
+    "tech": ["Python", "SQLite", "GitHub Actions", "Apps Script", "Discord API", "Pytest"],
+    "github": "https://github.com/jlu443/Job-Tracker-V2",
+    "live": "https://docs.google.com/spreadsheets/d/1feo_7QowckQVM31Ug4xqmEYjXjsxzoX5sCyzvH9QjOk/edit?usp=sharing"
+  },
+  {
+    "id": "project-4",
+    "title": "Bartholomew",
+    "description": "2.8B-parameter language model trained from scratch on pre-1930 public-domain books, so its knowledge ends in 1930. I write the system prompt that shapes its conversational pre-1930 companion persona.",
+    "tech": ["Python", "PyTorch", "Hugging Face", "Weights & Biases", "Prompt Engineering"],
+    "github": "https://github.com/zachnorton14/bartholomew-v2",
+    "live": "https://www.unboundedlab.com/chat/bartholomew"
   },
   {
     "id": "project-3",
