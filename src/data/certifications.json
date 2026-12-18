@@ -1,0 +1,19 @@
+[
+  {
+    "name": "CompTIA Security+",
+    "issuer": "CompTIA",
+    "status": "completed"
+  },
+  {
+    "name": "CCNA",
+    "issuer": "Cisco",
+    "description": "Cisco Certified Network Associate",
+    "status": "in-progress"
+  },
+  {
+    "name": "SANS SEC540",
+    "issuer": "SANS Institute",
+    "description": "Cloud Native Security and DevSecOps Automation",
+    "status": "in-progress"
+  }
+]

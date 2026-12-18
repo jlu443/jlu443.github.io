@@ -3,6 +3,7 @@ import Navbar from './components/Navbar/Navbar.jsx'
 import Hero from './components/Hero/Hero.jsx'
 import Projects from './components/Projects/Projects.jsx'
 import Skills from './components/Skills/Skills.jsx'
+import Certifications from './components/Certifications/Certifications.jsx'
 import Experience from './components/Experience/Experience.jsx'
 import Publications from './components/Publications/Publications.jsx'
 import Writeups from './components/Writeups/Writeups.jsx'
@@ -21,6 +22,7 @@ function MainPage() {
         <Hero />
         <Projects />
         <Skills />
+        <Certifications />
         <Experience />
         <Publications />
         <Writeups />
