@@ -1,10 +1,10 @@
 [
   {
     "slug": "metactf-2026-agentic-pentagi",
-    "ctf": "MetaCTF 2026",
+    "ctf": "MetaCTF December 2026 Flash CTF",
     "challenge": "Agentic CTF Solving with PentAGI",
     "category": "ai",
-    "date": "2026-12",
+    "date": "2026-12-17",
     "featured": true,
     "summary": "Running an autonomous agent swarm against MetaCTF challenges with PentAGI and DeepSeek, and what it taught me about prompt templates, provider tuning, and preparation.",
     "tags": [

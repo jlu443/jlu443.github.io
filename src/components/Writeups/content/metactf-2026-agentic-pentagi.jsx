@@ -4,7 +4,7 @@ export default function Metactf2026AgenticPentagi() {
       <h2>Overview</h2>
       <p>
         This one is less of a traditional challenge writeup and more of a methodology writeup. Instead of
-        solving MetaCTF challenges by hand, I ran them through <strong>PentAGI</strong>, an open-source
+        solving the MetaCTF December 2026 Flash CTF challenges by hand, I ran them through <strong>PentAGI</strong>, an open-source
         autonomous penetration testing framework that coordinates a team of specialized AI agents inside an
         isolated Docker environment. My job shifted from typing commands to setting up the system, feeding it
         challenges, and steering it when it drifted.
@@ -12,13 +12,14 @@ export default function Metactf2026AgenticPentagi() {
 
       <h2>Setup</h2>
       <p>
-        PentAGI lets you plug in different LLM providers for different jobs, so I split the work by what
-        each model does best:
+        PentAGI splits the work across specialized agent roles, and each role can use its own model. I
+        customized the provider config so every role ran on the model best suited to it:
       </p>
       <ul>
-        <li><strong>DeepSeek via Together AI</strong> as the main engine, handling most of the agent reasoning and tool calls at a low cost per token.</li>
+        <li><strong>DeepSeek Flash</strong> as the main engine, covering the simple, primary_agent, pentester, generator, refiner, searcher, memorist, and installer roles. It drives most of the planning, recon, and tool calls at a low cost per token.</li>
+        <li><strong>Qwen2.5-Coder-32B</strong> for the coder role, writing the exploit scripts.</li>
+        <li><strong>Qwen3-235B</strong> for the adviser and reflector roles, bringing deeper reasoning when the swarm gets stuck.</li>
         <li><strong>OpenAI embeddings</strong> for the vector memory, so the agents could recall earlier findings and past techniques during a run.</li>
-        <li><strong>Claude Mythos</strong> for the heavy reasoning steps, where a stronger model is worth the extra cost.</li>
       </ul>
 
       <h2>Workflow</h2>
@@ -41,9 +42,10 @@ export default function Metactf2026AgenticPentagi() {
 
       <h3>2. Custom provider configs are the strongest play</h3>
       <p>
-        No single model is the best choice for every role. Pairing DeepSeek on Together AI for the bulk of
-        the work, OpenAI for embeddings, and Claude for the hardest reasoning gave a much better balance of
-        cost, speed, and solve quality than running everything through one provider.
+        No single model is the best choice for every role. Keeping a fast, cheap model like DeepSeek Flash
+        on the high-volume roles, handing exploit code to a dedicated coding model, and saving a larger
+        reasoning model for the adviser and reflector gave a much better balance of cost, speed, and solve
+        quality than running everything through one model.
       </p>
 
       <h3>3. Agentic CTFs move the work to preparation</h3>
