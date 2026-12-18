@@ -77,3 +77,16 @@
   line-height: 1.5;
   margin-top: 0.75rem;
 }
+
+.credential {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin-top: 1rem;
+}
+
+.credential:hover {
+  text-decoration: underline;
+  opacity: 1;
+}

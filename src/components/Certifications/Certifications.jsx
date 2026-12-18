@@ -26,6 +26,16 @@ export default function Certifications() {
               <h3 className={styles.name}>{cert.name}</h3>
               <p className={styles.issuer}>{cert.issuer}</p>
               {cert.description && <p className={styles.description}>{cert.description}</p>}
+              {cert.url && (
+                <a
+                  href={cert.url}
+                  className={styles.credential}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View credential &rarr;
+                </a>
+              )}
             </div>
           ))}
         </div>

@@ -11,6 +11,7 @@ const categoryColors = {
   forensics: '#69f0ae',
   osint: '#ffab40',
   misc: '#e0e0e0',
+  ai: '#ff80ab',
 }
 
 export default function Writeups() {
@@ -28,7 +29,7 @@ export default function Writeups() {
           {writeups.map((w) => (
             <article
               key={w.slug}
-              className={styles.card}
+              className={`${styles.card} ${w.featured ? styles.featured : ''}`}
               onClick={() => navigate(`/writeups/${w.slug}`)}
               role="link"
               tabIndex={0}

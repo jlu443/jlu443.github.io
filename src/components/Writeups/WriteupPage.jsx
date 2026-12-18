@@ -12,6 +12,7 @@ const categoryColors = {
   forensics: '#69f0ae',
   osint: '#ffab40',
   misc: '#e0e0e0',
+  ai: '#ff80ab',
 }
 
 const contentModules = import.meta.glob('./content/*.jsx')

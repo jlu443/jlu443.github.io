@@ -1,12 +1,32 @@
 [
   {
+    "slug": "metactf-2026-agentic-pentagi",
+    "ctf": "MetaCTF 2026",
+    "challenge": "Agentic CTF Solving with PentAGI",
+    "category": "ai",
+    "date": "2026-12",
+    "featured": true,
+    "summary": "Running an autonomous agent swarm against MetaCTF challenges with PentAGI and DeepSeek, and what it taught me about prompt templates, provider tuning, and preparation.",
+    "tags": [
+      "AI agents",
+      "PentAGI",
+      "DeepSeek",
+      "LLM orchestration",
+      "methodology"
+    ]
+  },
+  {
     "slug": "ehax-2026-lost-land",
     "ctf": "eHAX 2026",
     "challenge": "Lost Land",
     "category": "osint",
     "date": "2026-02-27",
     "summary": "Using geographic clues to identify a remote Australian railway stop with a population of 4.",
-    "tags": ["OSINT", "geolocation", "Australia"]
+    "tags": [
+      "OSINT",
+      "geolocation",
+      "Australia"
+    ]
   },
   {
     "slug": "ehax-2026-lost-biker",
@@ -15,7 +35,12 @@
     "category": "osint",
     "date": "2026-02-27",
     "summary": "Multi-platform OSINT trail from username discovery through steganography to hidden Reddit clues. Unsolved.",
-    "tags": ["OSINT", "steganography", "social media", "unsolved"]
+    "tags": [
+      "OSINT",
+      "steganography",
+      "social media",
+      "unsolved"
+    ]
   },
   {
     "slug": "ritsec-2026-pork-lubber",
@@ -24,7 +49,12 @@
     "category": "misc",
     "date": "2026-04-03",
     "summary": "Using traceroute hop analysis and IP geolocation to identify the U.S. state assigned a specific subnet.",
-    "tags": ["misc", "networking", "IP geolocation", "traceroute"]
+    "tags": [
+      "misc",
+      "networking",
+      "IP geolocation",
+      "traceroute"
+    ]
   },
   {
     "slug": "bitsctf-2026-radio-telescope",
@@ -33,6 +63,11 @@
     "category": "misc",
     "date": "2026-02-20",
     "summary": "Extracting stable numbers from noisy log data and converting them to ASCII to reveal the flag.",
-    "tags": ["misc", "data analysis", "Python", "ASCII"]
+    "tags": [
+      "misc",
+      "data analysis",
+      "Python",
+      "ASCII"
+    ]
   }
 ]
